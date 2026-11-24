@@ -1,0 +1,31 @@
+<!--{"title":"Galeri — ABKO · Davines Türkiye","desc":"ABKO ve Davines'ten kareler: salonlar, kampanya çekimleri, Davines Köyü, ürünler ve etkinlikler.","nav":"galeri","body":"is-page"}-->
+      <section class="phero">
+        <div class="wrap">
+          <p class="eyebrow">Galeri</p>
+          <div class="phero__grid">
+            <h1 class="display-xl" data-split>Kareler ve <em>anlar</em>.</h1>
+            <p class="lead phero__lead" data-reveal>
+              Salonlardan, kampanya çekimlerinden, Parma'daki Davines Köyü'nden ve etkinliklerden.
+              Büyütmek için bir fotoğrafa tıklayın.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="gfilter" role="group" aria-label="Galeriyi filtrele">
+            <button type="button" data-filter="all" aria-pressed="true">Tümü</button>
+            <button type="button" data-filter="salon" aria-pressed="false">Salon ve saç</button>
+            <button type="button" data-filter="kampanya" aria-pressed="false">Kampanya</button>
+            <button type="button" data-filter="koy" aria-pressed="false">Davines Köyü</button>
+            <button type="button" data-filter="urun" aria-pressed="false">Ürünler</button>
+            <button type="button" data-filter="etkinlik" aria-pressed="false">Etkinlik</button>
+          </div>
+          <div class="ggrid" data-gallery>
+          {{gallery}}
+          </div>
+        </div>
+      </section>
+
+      {{cta}}

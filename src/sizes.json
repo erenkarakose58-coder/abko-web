@@ -1,0 +1,866 @@
+{
+"bc-badge.png": [
+296,
+352
+],
+"bc-cover.jpg": [
+1536,
+800
+],
+"ce-cover.jpg": [
+1600,
+546
+],
+"cf-2006.jpg": [
+1000,
+750
+],
+"cf-2017.jpg": [
+1000,
+750
+],
+"cf-2018.jpg": [
+1000,
+750
+],
+"cf-cover.jpg": [
+536,
+537
+],
+"dh-cover.jpg": [
+1024,
+520
+],
+"dv-2.jpg": [
+938,
+1024
+],
+"dv-cover.jpg": [
+1400,
+712
+],
+"ep-cover.jpg": [
+1600,
+547
+],
+"et-band.jpg": [
+1400,
+350
+],
+"et-cover.jpg": [
+1000,
+1000
+],
+"film-poster-crop.jpg": [
+1076,
+720
+],
+"film-poster.jpg": [
+1280,
+720
+],
+"img1.jpg": [
+1400,
+700
+],
+"img10.jpg": [
+900,
+1200
+],
+"img2.jpg": [
+1400,
+700
+],
+"img3.jpg": [
+1400,
+700
+],
+"img4.jpg": [
+1400,
+700
+],
+"img5.jpg": [
+1400,
+700
+],
+"img6.jpg": [
+1400,
+700
+],
+"img7.jpg": [
+1400,
+700
+],
+"img8.jpg": [
+1150,
+430
+],
+"img9.jpg": [
+1400,
+700
+],
+"m-bcorp.jpg": [
+1024,
+533
+],
+"m-carbon.jpg": [
+536,
+537
+],
+"m-cartaetica.jpg": [
+1024,
+350
+],
+"m-ekopaketleme.jpg": [
+1024,
+350
+],
+"m-ethios.jpg": [
+1000,
+400
+],
+"m-village.jpg": [
+1024,
+521
+],
+"p-ehc.jpg": [
+1300,
+645
+],
+"p-hog.jpg": [
+1300,
+544
+],
+"p-su.jpg": [
+1300,
+764
+],
+"qo-cover.jpg": [
+1000,
+500
+],
+"qo-logo.png": [
+600,
+442
+],
+"qo-olive.jpg": [
+500,
+500
+],
+"tr-aziz.jpg": [
+768,
+1151
+],
+"tr-cetin.jpg": [
+768,
+1151
+],
+"dv/alchemic.jpg": [
+1400,
+700
+],
+"dv/authentic-cizim-1.jpg": [
+1135,
+765
+],
+"dv/authentic-cizim-2.jpg": [
+1200,
+900
+],
+"dv/authentic.jpg": [
+1400,
+700
+],
+"dv/aycicegi.jpg": [
+1000,
+1000
+],
+"dv/bahce-bilim.jpg": [
+1400,
+700
+],
+"dv/bahce-kadin.jpg": [
+1000,
+1000
+],
+"dv/bcorp-kitap.jpg": [
+1200,
+900
+],
+"dv/bollati-aile.jpg": [
+1110,
+833
+],
+"dv/circle-2.jpg": [
+1200,
+900
+],
+"dv/circle.jpg": [
+1400,
+700
+],
+"dv/ekinezya.jpg": [
+1000,
+1000
+],
+"dv/enginar.jpg": [
+1000,
+1000
+],
+"dv/essential-renkli.jpg": [
+1333,
+1000
+],
+"dv/essential.jpg": [
+1400,
+700
+],
+"dv/fagl-camasir.jpg": [
+1000,
+800
+],
+"dv/fagl-cim.jpg": [
+2000,
+1500
+],
+"dv/fagl-ekmek.jpg": [
+1000,
+800
+],
+"dv/fagl-el.jpg": [
+1000,
+800
+],
+"dv/fagl-oda.jpg": [
+1000,
+800
+],
+"dv/fagl-ruh.jpg": [
+1000,
+800
+],
+"dv/fuorisalone-1.jpg": [
+1200,
+800
+],
+"dv/fuorisalone-2.jpg": [
+1200,
+800
+],
+"dv/fuorisalone-3.jpg": [
+1200,
+800
+],
+"dv/limon.jpg": [
+1000,
+1000
+],
+"dv/more-inside.jpg": [
+1400,
+700
+],
+"dv/naturaltech-raf.jpg": [
+1080,
+1080
+],
+"dv/naturaltech.jpg": [
+1400,
+700
+],
+"dv/oi-2.jpg": [
+1000,
+1000
+],
+"dv/oi-dans.jpg": [
+1200,
+900
+],
+"dv/oi.jpg": [
+1400,
+700
+],
+"dv/pasta-bisiklet.jpg": [
+1200,
+900
+],
+"dv/pasta-tiras.jpg": [
+1400,
+1050
+],
+"dv/pasta.jpg": [
+1400,
+700
+],
+"dv/portakal.jpg": [
+650,
+433
+],
+"dv/salon-pelerin.jpg": [
+1156,
+867
+],
+"dv/su-plaj.jpg": [
+1200,
+900
+],
+"dv/su.jpg": [
+1400,
+700
+],
+"dv/tarla.jpg": [
+1333,
+1000
+],
+"dv/village-avlu.jpg": [
+1200,
+600
+],
+"dv/village-bahce.jpg": [
+1200,
+600
+],
+"dv/village-gece.jpg": [
+1138,
+786
+],
+"dv/village-hava.jpg": [
+1000,
+1000
+],
+"dv/village-restoran.jpg": [
+682,
+792
+],
+"dv/village-sera.jpg": [
+1000,
+1000
+],
+"dv/village-su.jpg": [
+1400,
+700
+],
+"dv/village-toplanti.jpg": [
+1138,
+786
+],
+"dv/world-raf.jpg": [
+1400,
+700
+],
+"galeri/bukle.jpg": [
+1200,
+1200
+],
+"galeri/deniz.jpg": [
+1200,
+1200
+],
+"galeri/love-yazi.jpg": [
+1200,
+900
+],
+"galeri/model-1.jpg": [
+1200,
+600
+],
+"galeri/model-2.jpg": [
+1200,
+600
+],
+"galeri/salon-yikama.jpg": [
+1200,
+504
+],
+"galeri/sari-sac.jpg": [
+1200,
+1200
+],
+"galeri/temizlik.jpg": [
+1200,
+300
+],
+"kolaj/bahce.jpg": [
+1000,
+651
+],
+"kolaj/fagl.jpg": [
+1800,
+900
+],
+"kolaj/hair-tour.jpg": [
+880,
+500
+],
+"kolaj/love.jpg": [
+1000,
+667
+],
+"kolaj/orgu-bw.jpg": [
+800,
+1124
+],
+"kolaj/orgu.jpg": [
+800,
+1124
+],
+"kolaj/orman.jpg": [
+825,
+516
+],
+"kolaj/ruh.jpg": [
+800,
+1067
+],
+"kolaj/sahil.jpg": [
+1000,
+667
+],
+"kolaj/salon.jpg": [
+768,
+509
+],
+"kolaj/seminer-bw.jpg": [
+1000,
+625
+],
+"kolaj/seminer-genis.jpg": [
+1500,
+750
+],
+"kolaj/seminer.jpg": [
+1000,
+625
+],
+"kolaj/uzun-sac.jpg": [
+800,
+959
+],
+"t/bc-cover.webp": [
+900,
+469
+],
+"t/ce-cover.webp": [
+900,
+307
+],
+"t/cf-2006.webp": [
+900,
+675
+],
+"t/cf-2017.webp": [
+900,
+675
+],
+"t/cf-2018.webp": [
+900,
+675
+],
+"t/cf-cover.webp": [
+536,
+537
+],
+"t/dh-cover.webp": [
+900,
+457
+],
+"t/dv-2.webp": [
+900,
+983
+],
+"t/dv-cover.webp": [
+900,
+458
+],
+"t/ep-cover.webp": [
+900,
+308
+],
+"t/et-band.webp": [
+900,
+225
+],
+"t/et-cover.webp": [
+900,
+900
+],
+"t/film-poster-crop.webp": [
+900,
+602
+],
+"t/film-poster.webp": [
+900,
+506
+],
+"t/img1.webp": [
+900,
+450
+],
+"t/img10.webp": [
+900,
+1200
+],
+"t/img2.webp": [
+900,
+450
+],
+"t/img3.webp": [
+900,
+450
+],
+"t/img4.webp": [
+900,
+450
+],
+"t/img5.webp": [
+900,
+450
+],
+"t/img6.webp": [
+900,
+450
+],
+"t/img7.webp": [
+900,
+450
+],
+"t/img8.webp": [
+900,
+337
+],
+"t/img9.webp": [
+900,
+450
+],
+"t/m-bcorp.webp": [
+900,
+468
+],
+"t/m-carbon.webp": [
+536,
+537
+],
+"t/m-cartaetica.webp": [
+900,
+308
+],
+"t/m-ekopaketleme.webp": [
+900,
+308
+],
+"t/m-ethios.webp": [
+900,
+360
+],
+"t/m-village.webp": [
+900,
+458
+],
+"t/p-ehc.webp": [
+900,
+447
+],
+"t/p-hog.webp": [
+900,
+377
+],
+"t/p-su.webp": [
+900,
+529
+],
+"t/qo-cover.webp": [
+900,
+450
+],
+"t/qo-olive.webp": [
+500,
+500
+],
+"t/tr-aziz.webp": [
+768,
+1151
+],
+"t/tr-cetin.webp": [
+768,
+1151
+],
+"t/dv/alchemic.webp": [
+900,
+450
+],
+"t/dv/authentic-cizim-1.webp": [
+900,
+607
+],
+"t/dv/authentic-cizim-2.webp": [
+900,
+675
+],
+"t/dv/authentic.webp": [
+900,
+450
+],
+"t/dv/aycicegi.webp": [
+900,
+900
+],
+"t/dv/bahce-bilim.webp": [
+900,
+450
+],
+"t/dv/bahce-kadin.webp": [
+900,
+900
+],
+"t/dv/bcorp-kitap.webp": [
+900,
+675
+],
+"t/dv/bollati-aile.webp": [
+900,
+675
+],
+"t/dv/circle-2.webp": [
+900,
+675
+],
+"t/dv/circle.webp": [
+900,
+450
+],
+"t/dv/ekinezya.webp": [
+900,
+900
+],
+"t/dv/enginar.webp": [
+900,
+900
+],
+"t/dv/essential-renkli.webp": [
+900,
+675
+],
+"t/dv/essential.webp": [
+900,
+450
+],
+"t/dv/fagl-camasir.webp": [
+900,
+720
+],
+"t/dv/fagl-cim.webp": [
+900,
+675
+],
+"t/dv/fagl-ekmek.webp": [
+900,
+720
+],
+"t/dv/fagl-el.webp": [
+900,
+720
+],
+"t/dv/fagl-oda.webp": [
+900,
+720
+],
+"t/dv/fagl-ruh.webp": [
+900,
+720
+],
+"t/dv/fuorisalone-1.webp": [
+900,
+600
+],
+"t/dv/fuorisalone-2.webp": [
+900,
+600
+],
+"t/dv/fuorisalone-3.webp": [
+900,
+600
+],
+"t/dv/limon.webp": [
+900,
+900
+],
+"t/dv/more-inside.webp": [
+900,
+450
+],
+"t/dv/naturaltech-raf.webp": [
+900,
+900
+],
+"t/dv/naturaltech.webp": [
+900,
+450
+],
+"t/dv/oi-2.webp": [
+900,
+900
+],
+"t/dv/oi-dans.webp": [
+900,
+675
+],
+"t/dv/oi.webp": [
+900,
+450
+],
+"t/dv/pasta-bisiklet.webp": [
+900,
+675
+],
+"t/dv/pasta-tiras.webp": [
+900,
+675
+],
+"t/dv/pasta.webp": [
+900,
+450
+],
+"t/dv/portakal.webp": [
+650,
+433
+],
+"t/dv/salon-pelerin.webp": [
+900,
+675
+],
+"t/dv/su-plaj.webp": [
+900,
+675
+],
+"t/dv/su.webp": [
+900,
+450
+],
+"t/dv/tarla.webp": [
+900,
+675
+],
+"t/dv/village-avlu.webp": [
+900,
+450
+],
+"t/dv/village-bahce.webp": [
+900,
+450
+],
+"t/dv/village-gece.webp": [
+900,
+622
+],
+"t/dv/village-hava.webp": [
+900,
+900
+],
+"t/dv/village-restoran.webp": [
+682,
+792
+],
+"t/dv/village-sera.webp": [
+900,
+900
+],
+"t/dv/village-su.webp": [
+900,
+450
+],
+"t/dv/village-toplanti.webp": [
+900,
+622
+],
+"t/dv/world-raf.webp": [
+900,
+450
+],
+"t/galeri/bukle.webp": [
+900,
+900
+],
+"t/galeri/deniz.webp": [
+900,
+900
+],
+"t/galeri/love-yazi.webp": [
+900,
+675
+],
+"t/galeri/model-1.webp": [
+900,
+450
+],
+"t/galeri/model-2.webp": [
+900,
+450
+],
+"t/galeri/salon-yikama.webp": [
+900,
+378
+],
+"t/galeri/sari-sac.webp": [
+900,
+900
+],
+"t/galeri/temizlik.webp": [
+900,
+225
+],
+"t/kolaj/bahce.webp": [
+900,
+586
+],
+"t/kolaj/fagl.webp": [
+900,
+450
+],
+"t/kolaj/hair-tour.webp": [
+880,
+500
+],
+"t/kolaj/love.webp": [
+900,
+600
+],
+"t/kolaj/orgu-bw.webp": [
+800,
+1124
+],
+"t/kolaj/orgu.webp": [
+800,
+1124
+],
+"t/kolaj/orman.webp": [
+825,
+516
+],
+"t/kolaj/ruh.webp": [
+800,
+1067
+],
+"t/kolaj/sahil.webp": [
+900,
+600
+],
+"t/kolaj/salon.webp": [
+768,
+509
+],
+"t/kolaj/seminer-bw.webp": [
+900,
+562
+],
+"t/kolaj/seminer-genis.webp": [
+900,
+450
+],
+"t/kolaj/seminer.webp": [
+900,
+562
+],
+"t/kolaj/uzun-sac.webp": [
+800,
+959
+]
+}

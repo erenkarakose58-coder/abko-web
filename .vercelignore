@@ -1,0 +1,6 @@
+.vercel
+.env*
+src
+build.mjs
+.gitignore
+README.md
