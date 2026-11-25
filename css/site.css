@@ -1344,7 +1344,6 @@ body.menu-open {
 }
 .footer__logo {
   width: 240px;
-  filter: invert(1) brightness(1.6);
 }
 .footer__brand p {
   margin-top: 20px;

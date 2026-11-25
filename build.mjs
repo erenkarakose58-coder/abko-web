@@ -14,7 +14,7 @@ const hash = (f) =>
 
 const NAV = [
   ["hakkimizda", "Hakkımızda"],
-  ["koleksiyonlar", "Koleksiyonlar"],
+  ["koleksiyonlar", "Davines Ürün Ailesi"],
   ["davines-dunyasi", "Davines Dünyası"],
   ["akademi", "Akademi"],
   ["galeri", "Galeri"],
@@ -138,7 +138,7 @@ ${body.trim()}
       <div class="wrap">
         <div class="footer__top">
           <div class="footer__brand">
-            <img class="footer__logo" src="/abko-logo-t.png" alt="ABKO · Davines" width="1215" height="301" loading="lazy" />
+            <img class="footer__logo" src="/abko-logo-fagl-white.png" alt="ABKO · Davines For a Good Life" width="1169" height="301" loading="lazy" />
             <p>2008'den bu yana Davines'in Türkiye'deki tek yetkili distribütörü.</p>
           </div>
           <nav class="footer__col" aria-label="Site">
