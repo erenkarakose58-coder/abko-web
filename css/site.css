@@ -684,13 +684,15 @@ body.menu-open {
   align-items: center;
 }
 .hero__title {
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: clamp(50px, min(10.4vw, 17vh), 190px);
-  line-height: 0.9;
-  letter-spacing: -0.025em;
+  font-family: "Jost", var(--sans);
+  font-weight: 500;
+  font-size: clamp(38px, min(8vw, 13.5vh), 150px);
+  line-height: 1;
+  letter-spacing: -0.01em;
 }
 .hero__title em {
+  font-family: "Jost", var(--sans);
+  font-weight: 400;
   color: var(--accent);
 }
 .hero__lead {

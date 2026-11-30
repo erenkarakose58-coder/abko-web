@@ -64,7 +64,13 @@ function layout(slug, meta, body) {
     <link rel="preload" href="/fonts/instrument-serif-normal-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/instrument-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/instrument-serif-italic-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/instrument-serif-italic-latin-ext.woff2" as="font" type="font/woff2" crossorigin />${
+      isHome
+        ? `
+    <link rel="preload" href="/fonts/jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/jost-italic-latin.woff2" as="font" type="font/woff2" crossorigin />`
+        : ""
+    }
     <link rel="stylesheet" href="/css/fonts.css?v=${hash("css/fonts.css")}" />
     <link rel="stylesheet" href="/css/site.css?v=${hash("css/site.css")}" />
     <script>
